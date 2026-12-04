@@ -1,16 +1,16 @@
-## Hi there 👋
+Hi 👋 I'm Sarani Sandareka
+🎓 Software Engineering Undergraduate
+📚 Currently learning: DSA / Web Development / AI-ML
+🚀 Building projects to improve my skills
+📫 Email: saranisandareka727@gmail.com
+🔗 LinkedIn: linkedin.com/in/sarani-sandareka-a200643b6
 
-<!--
-**SaraniSandareka/SaraniSandareka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Languages & Tools
+Languages: Java, Python, JavaScript, C++
+Web: HTML, CSS, React, Node.js
+Tools: Git, GitHub, VS Code
+🎯 My Goals
+Build 3 portfolio projects
+Practice coding daily (LeetCode)
+Get a software internship
+"Learn. Build. Repeat." 💻
